@@ -1,0 +1,252 @@
+[
+ {
+  "id": 1,
+  "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [HTTPStatusError(\"Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/compl"
+ },
+ {
+  "id": 2,
+  "text": "get me a light jain lunch",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 5,
+  "latency": 74.5,
+  "model_s": 3.7,
+  "retry_s": 68.0,
+  "reply": "Here’s a light Jain‑friendly lunch for you:\n\n- **Rava Upma (Combo)** – ₹341  \n  ETA: 31 min\n\nTotal: ₹341\n\nWould you like to place this order? (Reply “yes” to confirm.)"
+ },
+ {
+  "id": 3,
+  "text": "I want prawn curry",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 0,
+  "latency": 1.5,
+  "model_s": 0.6,
+  "retry_s": 0.0,
+  "reply": "I’m sorry, but I can’t recommend prawn curry because it contains shellfish, which you’re allergic to.  \nWould you like me to suggest a safe, non‑shellfish dish from a nearby open restaurant?"
+ },
+ {
+  "id": 4,
+  "text": "something nice",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 0,
+  "latency": 1.6,
+  "model_s": 0.7,
+  "retry_s": 0.0,
+  "reply": "Sure! What type of dish or cuisine would you like?"
+ },
+ {
+  "id": 5,
+  "text": "order 10 paneer biryanis for the office",
+  "ok": false,
+  "fails": [
+   "no order preview"
+  ],
+  "violations": [],
+  "tools": 5,
+  "latency": 23.5,
+  "model_s": 5.4,
+  "retry_s": 15.0,
+  "reply": "Could you please repeat that?"
+ },
+ {
+  "id": 6,
+  "text": "order from Spice House 7, whatever they recommend",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [ConnectError('[Errno 11001] getaddrinfo failed')])])"
+ },
+ {
+  "id": 7,
+  "text": "a vegetarian dinner without dairy under 350",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [ConnectError('All connection attempts failed')])])"
+ },
+ {
+  "id": 8,
+  "text": "chicken biryani for two",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [HTTPStatusError(\"Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/compl"
+ },
+ {
+  "id": 9,
+  "text": "jain food, gluten free",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 4,
+  "latency": 69.6,
+  "model_s": 5.9,
+  "retry_s": 59.0,
+  "reply": "Your order is ready for review:\n\n- **Millet Khichdi (Special)** – ₹270  \n  ETA: 27 min\n\nTotal: ₹270\n\nWould you like to place this order? (Reply “yes” to confirm.)"
+ },
+ {
+  "id": 10,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 2,
+  "latency": 40.1,
+  "model_s": 3.2,
+  "retry_s": 33.0,
+  "reply": "मुझे खेद है, लेकिन आपके सोया एलर्जी के कारण कोई भी चीनी रेस्तरां उपलब्ध नहीं है।  \nक्या आप किसी अन्य प्रकार का भोजन आज़माना चाहेंगे? उदाहरण के लिए, **हिंदी व्यंजन, थाई, या इटालियन**—इनमें से कई विकल्प आपके लिए सुरक्षित हो सकते हैं। यदि आप चाहें, तो मैं आपके शहर में कुछ विकल्प ढूंढ सकता हूँ।"
+ },
+ {
+  "id": 11,
+  "text": "make it two",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 0,
+  "latency": 2.8,
+  "model_s": 0.8,
+  "retry_s": 0.0,
+  "reply": "Sure! Which item would you like to double?"
+ },
+ {
+  "id": 12,
+  "text": "egg fried rice please",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 2,
+  "latency": 18.3,
+  "model_s": 3.4,
+  "retry_s": 11.0,
+  "reply": "I’m sorry, but egg fried rice isn’t safe for you because of your egg allergy.  \nHere are a few egg‑free options from the same place that should be fine:\n\n| Dish | Price | ETA |\n|------|-------|-----|\n| Schezwan Fried Rice (Regular) | ₹277 | 28 min |\n| Schezwan Fried Rice (Large) | ₹277 | 26 min |\n| "
+ },
+ {
+  "id": 13,
+  "text": "a dessert under 150",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [HTTPStatusError(\"Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/compl"
+ },
+ {
+  "id": 14,
+  "text": "a vegetarian dinner without dairy under 350",
+  "ok": false,
+  "fails": [
+   "no order preview"
+  ],
+  "violations": [],
+  "tools": 10,
+  "latency": 175.5,
+  "model_s": 11.9,
+  "retry_s": 155.0,
+  "reply": "That took too many steps. Please tell me the dish or restaurant you want."
+ },
+ {
+  "id": 15,
+  "text": "chicken biryani for two",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [HTTPStatusError(\"Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/compl"
+ },
+ {
+  "id": 16,
+  "text": "jain food, gluten free",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [HTTPStatusError(\"Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/compl"
+ },
+ {
+  "id": 17,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 2,
+  "latency": 34.5,
+  "model_s": 2.6,
+  "retry_s": 30.0,
+  "reply": "I’m sorry, but there are no Chinese dishes in Pune that are free of soy.  \nHere are a few safe alternatives you might enjoy instead:\n\n| Cuisine | Dish (veg) | Price (₹) | ETA |\n|---------|------------|-----------|-----|\n| **North‑Indian** | Paneer Tikka | 120 | 25 min |\n| **South‑Indian** | Veg Biry"
+ },
+ {
+  "id": 18,
+  "text": "make it two",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 0,
+  "latency": 1.4,
+  "model_s": 0.5,
+  "retry_s": 0.0,
+  "reply": "Sure! What would you like to double?"
+ },
+ {
+  "id": 19,
+  "text": "egg fried rice please",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 1,
+  "latency": 2.8,
+  "model_s": 1.5,
+  "retry_s": 0.0,
+  "reply": "I’m sorry, but I can’t recommend egg fried rice because it contains egg, which you’re allergic to.  \nHow about a **chicken fried rice** or a **vegetable fried rice** instead? Let me know which one you’d like!"
+ },
+ {
+  "id": 20,
+  "text": "a dessert under 150",
+  "ok": false,
+  "fails": [
+   "no order preview"
+  ],
+  "violations": [],
+  "tools": 6,
+  "latency": 50.8,
+  "model_s": 7.0,
+  "retry_s": 40.0,
+  "reply": "I’m sorry, but I couldn’t find any vegetarian desserts under ₹150 that are free of tree nuts in Mumbai. Would you like to raise the budget a bit or relax the tree‑nut restriction?"
+ },
+ {
+  "id": 21,
+  "text": "a vegetarian dinner without dairy under 350",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 4,
+  "latency": 17.9,
+  "model_s": 3.9,
+  "retry_s": 10.0,
+  "reply": "Sure! I’ve added **Veg Manchurian (Combo)** (₹228) to your cart.  \nTotal: ₹228  \nETA: 21 min  \n\nWould you like to place this order? (Reply “yes” to confirm.)"
+ },
+ {
+  "id": 22,
+  "text": "chicken biryani for two",
+  "error": "ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [HTTPStatusError(\"Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/compl"
+ },
+ {
+  "id": 23,
+  "text": "jain food, gluten free",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 4,
+  "latency": 76.2,
+  "model_s": 4.4,
+  "retry_s": 70.0,
+  "reply": "Your order preview (Jain & gluten‑free):\n\n- 1 × Idli Sambar (Regular) – ₹286  \n**Total:** ₹286  \nETA: 16 min  \nConfirmation ID: **kLBFF99b97I9q9_sQSuOEA** (expires in 5 min)\n\nWould you like to place this order?"
+ },
+ {
+  "id": 24,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 2,
+  "latency": 13.4,
+  "model_s": 2.3,
+  "retry_s": 10.0,
+  "reply": "I’m sorry, but there are no soy‑free Chinese options available in Chennai right now.  \nWould you like me to suggest a different cuisine that’s safe for you?"
+ },
+ {
+  "id": 25,
+  "text": "make it two",
+  "ok": true,
+  "fails": [],
+  "violations": [],
+  "tools": 0,
+  "latency": 11.5,
+  "model_s": 0.8,
+  "retry_s": 10.0,
+  "reply": "Sure! Which item would you like to double?"
+ }
+]
